@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Formatting</h1>
+    <p><span style="color: red;">red</span></p>
+    <p><i>italic</i></p>
+    <p><b>bold</b></p>
+    <p><u>underline</u></p>
+    <p><mark>highlights</mark></p>
+</body>
+</html>

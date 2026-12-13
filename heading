@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>All Heading</h1>
+    <h1><span style="color: blueviolet;">h1</span></h1>
+    <h2><span style="color: brown;">H2</span></h2>
+    <h3><span style="color:red;">H3</span></h3>
+    <h4><span style="color: greenyellow;">H4</span></h4>
+    <h5><span style="color: yellow;">H5</span></h5>
+    <h6>H6</h6>
+</body>
+</html>

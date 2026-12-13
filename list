@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Ordered list , Unordered list & Definition list</h2>
+    <h4>1. Ordered list</h4>
+    <ol>
+        <li>pen</li>
+        <li>paper</li>
+    </ol>
+    <h4>2. Unordered list</h4>
+    <ul>
+        <li>pen</li>
+        <li>paper</li>
+    </ul>
+    <h4>3. Definition list</h4>
+    <dl><dt>1. pen</dt><dd>use for writing</dd></dl>
+    <dl>
+        <dt>
+            2. paper <dd> in which we write</dd>
+        </dt>
+    </dl>
+    
+</body>
+</html>

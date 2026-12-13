@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+        <THead>
+            <TR>
+                <TH>FRUIT</TH>
+                <TH>RICE</TH>
+                <TH>COLOUR</TH>
+            </TR>
+            <TBody>
+                <TR>
+                    <TH>4</TH>
+                    <TH>7</TH>
+                    <TH>7</TH>
+                </TR>
+            </TBody>
+        </THead>
+
+    </table>
+    <TABle border="4">
+        <THead>
+            <TR>
+                <TH>FRUIT</TH>
+            </TR>
+        </THead>
+        <TBody>
+            <TR>
+                <TD rowspan="2">APPLE</TD>
+                <TD>99</TD>
+            </TR><TR>
+                <TD>55</TD>
+            </TR>
+        </TBody>
+    </TABle>
+    <TAble border="">
+            <THead>
+                <TR>
+                    <TH colspan="3">PEN</TH>
+                </TR>
+            </THead>
+            <TBody>
+                <TR>
+                    <TD>77</TD>
+                    <TD>66</TD>
+                    <TD>44</TD>
+                </TR>
+            </TBody>
+            
+    </TAble>
+</body>
+</html>
